@@ -1,0 +1,14 @@
+# Smart Student Task Manager
+
+## Features
+- Student Dashboard
+- Assignment Reminder
+- Study Schedule
+- Deadline Tracker
+- Task Management
+
+## Project Details
+1. Project Name: Finals
+2. Student Name: Uvesh Rana
+3. Course Code: COMP120
+4. College Name: Centennial College
