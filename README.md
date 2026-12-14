@@ -20,3 +20,4 @@ This project helps students manage assignments and deadlines.
 Maintainer: Uvesh Rana
 GitHub: Uvesh-mr-u
 Project documentation
+Temporary incorrect information
