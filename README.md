@@ -12,3 +12,6 @@
 2. Student Name: Uvesh Rana
 3. Course Code: COMP120
 4. College Name: Centennial College
+
+## Project Goal
+This project helps students manage assignments and deadlines.
