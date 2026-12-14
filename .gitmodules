@@ -1,0 +1,3 @@
+[submodule "ThinkPython2"]
+	path = ThinkPython2
+	url = https://github.com/AllenDowney/ThinkPython2.git
